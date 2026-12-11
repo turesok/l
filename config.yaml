@@ -1,4 +1,13 @@
+cat <<EOF > config.yaml
 plot_dirs:
   - '/plots'
 
 url: 'https://pool.signumcoin.ro'
+hdd_reader_thread_count: 0
+hdd_use_direct_io: true
+cpu_threads: 0
+cpu_worker_task_count: 4
+cpu_nonces_per_cache: 65536
+target_deadline: 31536000
+submit_only_best: true
+EOF
