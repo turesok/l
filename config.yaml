@@ -1,3 +1,4 @@
+cat <<EOF > config.yaml
 plot_dirs:
   - '/plots'
 
@@ -9,3 +10,4 @@ cpu_worker_task_count: 4
 cpu_nonces_per_cache: 65536
 target_deadline: 31536000
 submit_only_best: true
+EOF
