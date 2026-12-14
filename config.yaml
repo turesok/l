@@ -1,42 +1,13 @@
-# Service configuration
-server:
-    host: 0.0.0.0
-    # 服务端口
-    # Service port
-    port: 9190
+cat <<EOF > config.yaml
+plot_dirs:
+  - '/plots'
 
-# db filename
-dbFile: "proxy.db"
-
-chains:
-    -
-        chain: ar
-        # Configure the apikey of ar, configure it before generating the db file, and it will be automatically written to the db
-        # 配置ar的apikey，在未生成db文件前配置好，会自动写入到db中
-        apiKey: "areco000-51ff-d15e-8835-c2dd5f697000"
-
-# socket5 or http proxy
-proxy:
-    # E.g http://127.0.0.1:8888 socks5://127.0.0.1:8888
-    url: ""
-    username: ""
-    password: ""
-
-parameters:
-    # 刷新新文件间隔
-    # Refresh new files interval
-    loadInterval: 120
-    # v5文件路径
-    # v5 file path
-    path:
-        - "D:/ar"
-    # 缓存路径,建议使用SSD硬盘
-    # Cache path, recommended to use SSD hard drive
-    cachePath: ""
-    # 下载线程数,建议设置为5~10
-    # Download thread count, recommended to set to 5~10
-    downloadThread: 5
-    # 下载好的数据存放路径，如果不设置plot完成后，就会从缓存路径中删除
-    # Path to store downloaded data, if not set, the data will be deleted from the cache path after plotting
-    downloadPath:
-        - "D:/ar/download"
+url: 'https://pool.signumcoin.ro'
+hdd_reader_thread_count: 0
+hdd_use_direct_io: true
+cpu_threads: 0
+cpu_worker_task_count: 4
+cpu_nonces_per_cache: 65536
+target_deadline: 31536000
+submit_only_best: true
+EOF
