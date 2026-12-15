@@ -1,6 +1,6 @@
 cat <<EOF > config.yaml
 plot_dirs:
-  - '/plots'
+  - '/content/drive/MyDrive/plots'
 
 url: 'https://pool.signumcoin.ro'
 hdd_reader_thread_count: 0
